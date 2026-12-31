@@ -30,7 +30,7 @@ const senthamizh_Selvi = {
 
 ## 💼 Experience
 
-- **Infosys Springboard 7.0 Internship** — ongoing
+- **Infosys Springboard 7.0 Internship** — completed
 
 <br/>
 
